@@ -1,7 +1,7 @@
 // Guarda o app no celular para funcionar sem internet.
 // Sempre tenta buscar a versão mais nova primeiro; sem internet, usa a cópia guardada.
 const CACHE = 'zoo-das-letras';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './vendor/three.min.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
